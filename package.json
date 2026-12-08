@@ -18,7 +18,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "mermaid": "12.4.0"
+    "mermaid": "12.4.1"
   },
   "devDependencies": {
     "@crxjs/vite-plugin": "2.4.0",

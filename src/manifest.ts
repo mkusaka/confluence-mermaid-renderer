@@ -1,7 +1,7 @@
 import { defineManifest } from "@crxjs/vite-plugin";
 import packageJson from "../package.json";
 
-export default defineManifest({
+export default defineManifest<string>({
   manifest_version: 3,
   name: "Confluence Mermaid Renderer",
   description: "Render Mermaid diagrams in Confluence Cloud code blocks.",
